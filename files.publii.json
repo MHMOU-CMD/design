@@ -1,0 +1,637 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "95bd8b80ade2b021f4ada3d84e7c4fbe"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/heba-allam",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/index.html",
+        "type": "file",
+        "md5": "a5b7398741424bd40bddc372346782bf"
+    },
+    {
+        "path": "authors/heba-allam/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/heba-allam/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/2/index.html",
+        "type": "file",
+        "md5": "301793d814cf49bc80fbaa4c6b59da91"
+    },
+    {
+        "path": "authors/heba-allam/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/3/index.html",
+        "type": "file",
+        "md5": "7fabaf816f681c7d17c30c40adbdbf88"
+    },
+    {
+        "path": "authors/heba-allam/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/4/index.html",
+        "type": "file",
+        "md5": "bc1234a0ad4d21f32ce9b45d7a8a7869"
+    },
+    {
+        "path": "authors/heba-allam/page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/5/index.html",
+        "type": "file",
+        "md5": "2bd135fd08719dd3cb3603fde3b18bfc"
+    },
+    {
+        "path": "authors/heba-allam/page/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/6/index.html",
+        "type": "file",
+        "md5": "3a85438948e81a83d06dcc088db1c569"
+    },
+    {
+        "path": "authors/heba-allam/page/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/7/index.html",
+        "type": "file",
+        "md5": "b9837dd4c9edd3495e28eb829744cba2"
+    },
+    {
+        "path": "authors/heba-allam/page/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/8/index.html",
+        "type": "file",
+        "md5": "20bc75035aa837c9b0e12d0e6f5e651a"
+    },
+    {
+        "path": "baroque-vs-victorian-furniture-understanding-two-iconic-luxury-design-styles",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/baroque-vs-victorian-furniture-understanding-two-iconic-luxury-design-styles/index.html",
+        "type": "file",
+        "md5": "dc012c6342e7e77f4ad7d01d08d2d5bd"
+    },
+    {
+        "path": "bespoke-furniture-custom-luxury-pieces-crafted-for-exceptional-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/bespoke-furniture-custom-luxury-pieces-crafted-for-exceptional-interiors/index.html",
+        "type": "file",
+        "md5": "95b90b3fc05329f31871f29e51ca69bd"
+    },
+    {
+        "path": "bnpl-furniture-buy-luxury-furniture-now-pay-over-time",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/bnpl-furniture-buy-luxury-furniture-now-pay-over-time/index.html",
+        "type": "file",
+        "md5": "760cba536120f2f4c5b6808a33a1fe7c"
+    },
+    {
+        "path": "buy-furniture-pay-later-a-complete-guide-to-luxury-furniture-financing",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/buy-furniture-pay-later-a-complete-guide-to-luxury-furniture-financing/index.html",
+        "type": "file",
+        "md5": "931dee3239020f9e8bc0d05c8b557d7b"
+    },
+    {
+        "path": "buy-now-pay-later-furniture-making-luxury-furniture-more-accessible-through-flexible-financing",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/buy-now-pay-later-furniture-making-luxury-furniture-more-accessible-through-flexible-financing/index.html",
+        "type": "file",
+        "md5": "b9cd20f25822835ad5218334b48414b4"
+    },
+    {
+        "path": "buy-now-pay-later-home-decor-how-to-finance-luxury-furniture-without-compromising-style",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/buy-now-pay-later-home-decor-how-to-finance-luxury-furniture-without-compromising-style/index.html",
+        "type": "file",
+        "md5": "cc673f5721121c1cdc1b8652b62b0e56"
+    },
+    {
+        "path": "california-king-bedroom-sets-a-guide-to-designing-a-luxury-master-suite-with-custom-craftsmanship",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/california-king-bedroom-sets-a-guide-to-designing-a-luxury-master-suite-with-custom-craftsmanship/index.html",
+        "type": "file",
+        "md5": "847ed7c55bb45a9817e62b061ecabde2"
+    },
+    {
+        "path": "classic-french-furniture-styles-a-guide-to-timeless-luxury-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/classic-french-furniture-styles-a-guide-to-timeless-luxury-interior-design/index.html",
+        "type": "file",
+        "md5": "24e0774078a00ae26a80ce47da5937bd"
+    },
+    {
+        "path": "classic-french-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/classic-french-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design/index.html",
+        "type": "file",
+        "md5": "ac5ec2d89fdc4c38f9a432aa2678b7bb"
+    },
+    {
+        "path": "classic-french-style-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/classic-french-style-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design/index.html",
+        "type": "file",
+        "md5": "607b5ea148568fc545819b6e476a6b63"
+    },
+    {
+        "path": "custom-furniture-a-guide-to-bespoke-luxury-pieces-for-personalized-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/custom-furniture-a-guide-to-bespoke-luxury-pieces-for-personalized-interiors/index.html",
+        "type": "file",
+        "md5": "c5d63e1850a34ceb8bab868af19efe65"
+    },
+    {
+        "path": "custom-made-furniture-a-complete-guide-to-luxury-bespoke-furniture-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/custom-made-furniture-a-complete-guide-to-luxury-bespoke-furniture-for-your-home/index.html",
+        "type": "file",
+        "md5": "61874c1580f6b08c6cc1c5c51db1d564"
+    },
+    {
+        "path": "egyptian-furniture-a-guide-to-luxury-designs-inspired-by-ancient-craftsmanship",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/egyptian-furniture-a-guide-to-luxury-designs-inspired-by-ancient-craftsmanship/index.html",
+        "type": "file",
+        "md5": "5a85be468eeab7d4e0198742da4db099"
+    },
+    {
+        "path": "egyptian-style-furniture-a-guide-to-ancient-inspired-luxury-furniture-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/egyptian-style-furniture-a-guide-to-ancient-inspired-luxury-furniture-design/index.html",
+        "type": "file",
+        "md5": "67834dbbc04ee408f287aa1fa3117697"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "38388bbddf4800a3086fb80011c7a45f"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "b4813b72b87afb82ac9b07422915edf9"
+    },
+    {
+        "path": "french-classic-furniture-a-guide-to-timeless-luxury-craftsmanship-and-elegant-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/french-classic-furniture-a-guide-to-timeless-luxury-craftsmanship-and-elegant-interior-design/index.html",
+        "type": "file",
+        "md5": "0487ca87365a934199ce28750af8c860"
+    },
+    {
+        "path": "french-design-furniture-a-guide-to-timeless-elegance-in-luxury-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/french-design-furniture-a-guide-to-timeless-elegance-in-luxury-interiors/index.html",
+        "type": "file",
+        "md5": "cd6084a7da82fa431672fce046c089b2"
+    },
+    {
+        "path": "french-inspired-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/french-inspired-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design/index.html",
+        "type": "file",
+        "md5": "26dad2b2f144d258d4bdd903164e39e2"
+    },
+    {
+        "path": "french-luxury-furniture-timeless-european-elegance-craftsmanship-and-custom-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/french-luxury-furniture-timeless-european-elegance-craftsmanship-and-custom-design/index.html",
+        "type": "file",
+        "md5": "dd1367a0bfb2a0a686a063adc9da0057"
+    },
+    {
+        "path": "french-style-furniture-a-guide-to-timeless-european-elegance-and-luxury-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/french-style-furniture-a-guide-to-timeless-european-elegance-and-luxury-interiors/index.html",
+        "type": "file",
+        "md5": "6633136eef6c763017708c1e1f6d791b"
+    },
+    {
+        "path": "french-style-furniture-a-guide-to-timeless-luxury-craftsmanship-and-elegant-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/french-style-furniture-a-guide-to-timeless-luxury-craftsmanship-and-elegant-interiors/index.html",
+        "type": "file",
+        "md5": "4e86361f5787688c45b96cfaa19dcfe9"
+    },
+    {
+        "path": "handmade-furniture-the-craftsmanship-behind-luxury-custom-and-timeless-home-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/handmade-furniture-the-craftsmanship-behind-luxury-custom-and-timeless-home-interiors/index.html",
+        "type": "file",
+        "md5": "55734fd518b487c26dab63c973822076"
+    },
+    {
+        "path": "home-furniture-buy-now-pay-later-how-to-finance-luxury-furniture-without-compromising-quality",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/home-furniture-buy-now-pay-later-how-to-finance-luxury-furniture-without-compromising-quality/index.html",
+        "type": "file",
+        "md5": "d8ff080b0626fc344ae9badc0ab5217e"
+    },
+    {
+        "path": "homey-design-catalog-exploring-traditional-luxury-furniture-styles-and-elegant-interior-inspirations",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/homey-design-catalog-exploring-traditional-luxury-furniture-styles-and-elegant-interior-inspirations/index.html",
+        "type": "file",
+        "md5": "6a64f7590b5a82e71b2973a110533c92"
+    },
+    {
+        "path": "homey-design-collections-a-guide-to-luxury-traditional-furniture-styles",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/homey-design-collections-a-guide-to-luxury-traditional-furniture-styles/index.html",
+        "type": "file",
+        "md5": "5c2f00afece35aff1c55c135bfe28934"
+    },
+    {
+        "path": "homey-design-furniture-creating-warm-elegant-and-comfortable-luxury-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/homey-design-furniture-creating-warm-elegant-and-comfortable-luxury-interiors/index.html",
+        "type": "file",
+        "md5": "55fe4fbee603ca93ce4ab47da7e384f4"
+    },
+    {
+        "path": "homey-design-furniture-exploring-classic-luxury-furniture-styles-materials-and-timeless-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/homey-design-furniture-exploring-classic-luxury-furniture-styles-materials-and-timeless-interiors/index.html",
+        "type": "file",
+        "md5": "fbc9e52aa3fe1f938c668e6ac0474c91"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "49c4ee3f33bab71979efec49cc4cd8a4"
+    },
+    {
+        "path": "italian-lacquer-furniture-a-guide-to-luxury-finishes-craftsmanship-and-timeless-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/italian-lacquer-furniture-a-guide-to-luxury-finishes-craftsmanship-and-timeless-interior-design/index.html",
+        "type": "file",
+        "md5": "9b7eaf065fecb88bb3c06d052300b2e6"
+    },
+    {
+        "path": "luxury-bedroom-furniture-sets-a-guide-to-designing-an-elegant-master-bedroom",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/luxury-bedroom-furniture-sets-a-guide-to-designing-an-elegant-master-bedroom/index.html",
+        "type": "file",
+        "md5": "5e442b74a09544e316c025b795ba3a23"
+    },
+    {
+        "path": "luxury-dining-tables-a-guide-to-choosing-handcrafted-designs-for-elegant-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/luxury-dining-tables-a-guide-to-choosing-handcrafted-designs-for-elegant-homes/index.html",
+        "type": "file",
+        "md5": "b0eb2d11dc80c68d9d30552bd1e5b332"
+    },
+    {
+        "path": "luxury-dressers-handcrafted-bedroom-storage-for-elegant-high-end-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/luxury-dressers-handcrafted-bedroom-storage-for-elegant-high-end-interiors/index.html",
+        "type": "file",
+        "md5": "a31d2e093ae61f891502e9135a44ef47"
+    },
+    {
+        "path": "luxury-handmade-furniture-the-craftsmanship-behind-timeless-custom-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/luxury-handmade-furniture-the-craftsmanship-behind-timeless-custom-interiors/index.html",
+        "type": "file",
+        "md5": "31684b6ee779b985b714da398113459a"
+    },
+    {
+        "path": "luxury-sofa-sets-a-guide-to-choosing-premium-living-room-furniture-for-elegant-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/luxury-sofa-sets-a-guide-to-choosing-premium-living-room-furniture-for-elegant-homes/index.html",
+        "type": "file",
+        "md5": "b891fbfc092832bd25a32ef0f0387a1d"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "1391e6b799d46907f4160825c594e667"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "c2999f3146d6623dc72105b3a7eb2896"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "c961189b95c5e4eae55e5aeff618cce3"
+    },
+    {
+        "path": "page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/5/index.html",
+        "type": "file",
+        "md5": "eb520887e18d67d176ca9aa534dc0fe7"
+    },
+    {
+        "path": "page/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/6/index.html",
+        "type": "file",
+        "md5": "052e9a8335d3a0d11a7667852a7d9f77"
+    },
+    {
+        "path": "page/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/7/index.html",
+        "type": "file",
+        "md5": "9a6c6b57fa55b749ba61730d47b90da6"
+    },
+    {
+        "path": "page/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/8/index.html",
+        "type": "file",
+        "md5": "7bc828d60f711443ab3fe7df5e15b92f"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "2afabb35ed7db704f8f8c182f8c1e8dd"
+    },
+    {
+        "path": "shop-now-pay-later-furniture-a-luxury-buyers-guide-to-flexible-furniture-financing",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/shop-now-pay-later-furniture-a-luxury-buyers-guide-to-flexible-furniture-financing/index.html",
+        "type": "file",
+        "md5": "cc1a56a031179bc754f5ed3b2f857891"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "ce48929aa32721f774225cdd4d885938"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "63a2d7d2679fbba635044c6bb93b5ca7"
+    },
+    {
+        "path": "traditional-french-furniture-timeless-luxury-craftsmanship-and-classic-european-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/traditional-french-furniture-timeless-luxury-craftsmanship-and-classic-european-design/index.html",
+        "type": "file",
+        "md5": "8eeb2cae6bfa8f46b6206fe9561257a8"
+    },
+    {
+        "path": "victorian-furniture-a-guide-to-timeless-luxury-craftsmanship-and-classic-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/victorian-furniture-a-guide-to-timeless-luxury-craftsmanship-and-classic-interior-design/index.html",
+        "type": "file",
+        "md5": "2866f39b8da776c81254c7c459074594"
+    },
+    {
+        "path": "victorian-style-furniture-a-complete-guide-to-timeless-luxury-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/victorian-style-furniture-a-complete-guide-to-timeless-luxury-interiors/index.html",
+        "type": "file",
+        "md5": "69325d94c8b44e2f5ed9e2d88df61801"
+    }
+]
